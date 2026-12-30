@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="插畫：竹匾上曝曬中的碎花生殼">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf3dd"/>
+      <stop offset="1" stop-color="#f3e2c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="18" fill="url(#sky)"/>
+  <circle cx="330" cy="52" r="24" fill="#f0c260"/>
+  <circle cx="330" cy="52" r="34" fill="#f0c260" opacity="0.35"/>
+  <ellipse cx="200" cy="210" rx="160" ry="42" fill="#c98a3d"/>
+  <ellipse cx="200" cy="200" rx="160" ry="42" fill="#e8b563"/>
+  <ellipse cx="200" cy="196" rx="132" ry="30" fill="#a9742f"/>
+  <g fill="#b9843c">
+    <ellipse cx="120" cy="192" rx="14" ry="6" transform="rotate(-15 120 192)"/>
+    <ellipse cx="160" cy="200" rx="12" ry="5" transform="rotate(20 160 200)"/>
+    <ellipse cx="205" cy="190" rx="15" ry="6" transform="rotate(-8 205 190)"/>
+    <ellipse cx="250" cy="200" rx="12" ry="5" transform="rotate(14 250 200)"/>
+    <ellipse cx="288" cy="192" rx="13" ry="6" transform="rotate(-20 288 192)"/>
+    <ellipse cx="100" cy="205" rx="10" ry="4" transform="rotate(10 100 205)"/>
+    <ellipse cx="230" cy="208" rx="11" ry="4" transform="rotate(-24 230 208)"/>
+  </g>
+  <path d="M70 110 Q85 92 100 110" stroke="#e8b563" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M300 100 Q315 82 330 100" stroke="#e8b563" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="200" cy="268" rx="150" ry="10" fill="#e0cba4" opacity="0.6"/>
+</svg>

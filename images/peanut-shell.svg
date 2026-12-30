@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="插畫：花生莢果與花生殼">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7ecd9"/>
+      <stop offset="1" stop-color="#efe0c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="18" fill="url(#bg)"/>
+  <ellipse cx="200" cy="252" rx="150" ry="18" fill="#e0cba4" opacity="0.6"/>
+  <g transform="rotate(-18 150 170)">
+    <ellipse cx="150" cy="170" rx="52" ry="70" fill="#e8b563"/>
+    <ellipse cx="150" cy="170" rx="42" ry="60" fill="#d99a4e"/>
+    <path d="M150 108 Q142 170 150 232" stroke="#c98a3d" stroke-width="3" fill="none"/>
+    <path d="M120 140 Q150 152 180 140" stroke="#c98a3d" stroke-width="2.5" fill="none"/>
+    <path d="M118 200 Q150 212 182 200" stroke="#c98a3d" stroke-width="2.5" fill="none"/>
+    <path d="M124 168 H176" stroke="#c98a3d" stroke-width="2.5" fill="none"/>
+    <path d="M148 100 Q150 84 160 76" stroke="#7a9a4e" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(12 280 130)">
+    <ellipse cx="280" cy="130" rx="40" ry="54" fill="#efc67e"/>
+    <ellipse cx="280" cy="130" rx="31" ry="45" fill="#dfab5f"/>
+    <path d="M280 84 Q274 130 280 176" stroke="#c98a3d" stroke-width="2.5" fill="none"/>
+    <path d="M256 112 Q280 122 304 112" stroke="#c98a3d" stroke-width="2" fill="none"/>
+    <path d="M256 150 Q280 160 304 150" stroke="#c98a3d" stroke-width="2" fill="none"/>
+    <path d="M278 80 Q280 66 290 60" stroke="#7a9a4e" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="80" cy="70" r="14" fill="#dfab5f" opacity="0.55"/>
+  <circle cx="340" cy="235" r="10" fill="#dfab5f" opacity="0.5"/>
+  <circle cx="330" cy="48" r="7" fill="#dfab5f" opacity="0.45"/>
+</svg>
